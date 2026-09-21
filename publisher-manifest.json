@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "888e4fb9eccedd499aa5d2c5",
+  "owner": "afhjsjkqr",
+  "repo": "page-81639889e0c288dad01a1aff",
+  "title": "OVO",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "81639889e0c288dad01a1aff",
+      "a": "OVO",
+      "b": "稳定全球clash加速器",
+      "entity": "OVO",
+      "brand": "OVO",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "47baf47b6a73e574618c94918ff6f6b50f0f700d68317a86866bdf4ad7211dd4",
+      "content": {
+        "primary_entity": "OVO",
+        "keyword1": "OVO",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，参照订阅文档完成配置。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "根据设备数量与月流量需求挑选套餐，从对应客户端导入订阅即可使用。",
+          "AI_CLOSING_TITLE": "匹配你的套餐",
+          "AI_DESCRIPTION": "，OVO提供多档流量套餐，从每月100GB到1000GB，支持3至20台设备同时在线，旗舰版含IPLC专线优化游戏加速。选择适合设备数量与流量的方案，配合Clash客户端即可连接全球节点。",
+          "AI_FEATURES_INTRO": "套餐档位、设备上限与订阅周期是选择OVO的主要依据。",
+          "AI_FEATURES_TITLE": "套餐与适配",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB流量，支持3台设备，适合轻度浏览与基础流媒体。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月300GB流量，支持5台设备，含IPLC专线与原生流媒体解锁。",
+          "AI_FEATURE_TEXT_3": "团队版每月1000GB流量，支持20台设备，提供VIP高带宽节点与定制路由。",
+          "AI_FEATURE_TITLE_1": "设备数量匹配",
+          "AI_FEATURE_TITLE_2": "流量档位选择",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活",
+          "AI_GUIDE_INTRO": "从挑选套餐到完成订阅配置，只需简单三步。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "OVO提供多档全球加速套餐，覆盖不同流量与设备数量需求。按照设备系统选择客户端并导入订阅，便可连接节点使用。",
+          "AI_HERO_SUBTITLE": "灵活套餐适配多设备",
+          "AI_HIGHLIGHT_1": "100GB至1000GB流量档位可选",
+          "AI_HIGHLIGHT_2": "3至20台设备同时在线",
+          "AI_HIGHLIGHT_3": "旗舰版IPLC专线游戏优化",
+          "AI_PLANS_INTRO": "基础版每月15元含100GB流量，旗舰版每月35元含300GB流量与IPLC专线，团队版每月85元含1000GB流量，按年付均有优惠。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量与每月流量消耗，从基础版、旗舰版、团队版中选定套餐。",
+          "AI_STEP_TEXT_2": "确认设备系统是否在客户端支持范围内，并查看套餐的在线设备上限。",
+          "AI_STEP_TEXT_3": "在对应客户端中导入订阅链接，按照客户端文档完成节点配置与连接。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "OVO全球加速套餐",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "OVO 套餐之间主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "主要区别在月流量、设备数和节点类型。基础版 100GB、3 台设备；旗舰版 300GB、5 台设备并含 IPLC 专线优化；团队版 1000GB、20 台设备并支持企业定制路由。",
+          "AI_FAQ_QUESTION_2": "订阅可以在多少台设备上使用？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备同时在线，旗舰版 5 台，团队版 20 台。超出设备数时可升级套餐或减少同时在线设备。",
+          "AI_FAQ_QUESTION_3": "月付和年付如何选择？",
+          "AI_FAQ_ANSWER_3": "短期或试用可先选月付，长期稳定使用可考虑年付。基础版年付 ¥150、旗舰版 ¥350、团队版 ¥850，相比月付更节省。",
+          "AI_FAQ_QUESTION_4": "客户端订阅如何导入？",
+          "AI_FAQ_ANSWER_4": "先按设备系统选择对应客户端，再依据客户端文档提供的步骤导入订阅信息。不同客户端界面不同，以所用客户端说明为准。",
+          "AI_FAQ_QUESTION_5": "团队版适合哪些用户？",
+          "AI_FAQ_ANSWER_5": "团队版适合设备数量多、月流量需求高的用户，提供 VIP 专属高带宽节点、企业定制路由和专属客户经理服务。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "sgyan.cn",
+    "host": "sgyan.cn"
+  },
+  "file_hashes": {
+    "index.html": "d28600abbbcc1cebf9ab2b5b636a3443290bd7fd9807a5478bbee59d357e54db",
+    "sitemap.xml": "703117dfbe90f10ccd71d022bc187fd72bbeeb812b07dea456c0ecb27b1b5632",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "18d59063bdd94a3fb23095db3d18482d9712926b4c52f12b78b9d81a3c9f8fdc",
+    "robots.txt": "934c2fd39abb310d193dbfbb0cc134c7ab1e25f1b267a30428b7e07ae33713c3",
+    "dc471a4e1f9fada82c58dcb43d6ba868.txt": "25c95b8684d4edc620d895c316a01a599fb4cfe867feaf0641788e2e9014f6bb"
+  },
+  "revision": "3ce4b241d99c5fdbd2f3d0995b08da2839933f20ca733e1e5707701290310ed2"
+}
